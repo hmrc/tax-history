@@ -2,6 +2,7 @@ import uk.gov.hmrc.DefaultBuildSettings.itSettings
 
 ThisBuild / majorVersion := 3
 ThisBuild / scalaVersion := "3.7.1"
+ThisBuild / dependencyOverrides ++= AppDependencies.overrides
 
 lazy val microservice =
   Project("tax-history", file("."))
